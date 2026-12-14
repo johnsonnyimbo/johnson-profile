@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Johnson John Nyimbo | Vol. 01: The Data Arc</title>
+<meta name="claude:search" content="A manga and shonen anime styled developer portfolio. Visitors read it like a manga volume: a cover with an interactive football transfer chart, chapters of projects in angled ink panels, a scroll-driven data story, and a skills section where language cards power up when clicked. Black ink on paper with crimson and cyan, plus a dark mode toggle that expands in a circle.">
+<meta name="description" content="Johnson John Nyimbo, Computer Science graduate in Dar es Salaam working toward data engineering. SQL, Python, PostgreSQL and Power BI, plus Laravel and Android apps including Primary SIMS, a school system for Tanzanian primary schools.">
+<meta property="og:title" content="Johnson John Nyimbo | Vol. 01: The Data Arc">
+<meta property="og:description" content="Karibu! A developer portfolio you read like a manga: data stories, apps and power-ups.">
+<meta property="og:image" content="/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09090B">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%2309090B'/><path d='M8 52 L56 12' stroke='%23FF2A3C' stroke-width='8'/><text x='32' y='44' font-family='Arial Black' font-size='30' text-anchor='middle' fill='%23F4F4F0'>J</text></svg>">
+<link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/zkg-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jbm-700.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function (d) {
+  var h = d.documentElement, m = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, t = null, p = null;
+  try { t = localStorage.getItem('jn-theme'); p = localStorage.getItem('jn-plain'); } catch (e) {}
+  if (t) h.setAttribute('data-theme', t);
+  if (p === '1') h.classList.add('plain');
+  h.classList.add('js'); if (!m && p !== '1') h.classList.add('motion');
+})(document);
+</script>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="speedlines" aria-hidden="true"></div>
+<div class="domain-text" aria-hidden="true"><span>領域展開</span></div>
+<div class="slash" aria-hidden="true"><i></i></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">JOHNSON<i>//</i></a>
+    <button class="btn menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <ul class="links" id="links">
+      <li><a href="#origin">Origin</a></li>
+      <li><a href="#data">Data arc</a></li>
+      <li><a href="#school">School arc</a></li>
+      <li><a href="#powers">Power-ups</a></li>
+      <li><a href="#training">Training</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="assets/cv/Johnson_John_Nyimbo_CV.pdf" download class="cv-link">CV ↓</a></li>
+      <li class="m-only"><button type="button" data-proxy="sound">Sound effects: off</button></li>
+      <li class="m-only"><button type="button" data-proxy="plain">Plain reading: off</button></li>
+    </ul>
+    <div class="tools">
+      <button class="icon-btn" type="button" id="sound" aria-pressed="false" aria-label="Sound effects" title="Sound effects (off)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 9c1.5 1.5 1.5 4.5 0 6M19 6c3 3 3 9 0 12"/><path class="m" d="M16 9l5 6M21 9l-5 6"/></svg>
+      </button>
+      <button class="icon-btn zukan-btn" type="button" id="zukan-btn" aria-expanded="false" aria-controls="zukan" title="Collection">
+        <span lang="ja" aria-hidden="true">図鑑</span><span class="sr-only">Collection</span><b id="zukan-count">0/6</b>
+      </button>
+      <button class="icon-btn" type="button" id="plain" aria-pressed="false" aria-label="Plain reading" title="Plain reading: turn effects off">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 6h14M5 11h14M5 16h9"/></svg>
+      </button>
+      <button class="btn solid domain" type="button" id="domain" aria-pressed="false"><span class="full">DOMAIN EXPANSION //&nbsp;</span><span class="jp" lang="ja">領域展開</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= COVER ================= -->
+<section class="cover" id="top" aria-label="Cover">
+  <div class="wrap cover-grid">
+    <div>
+      <span class="vol">VOL. 01</span>
+      <h1 class="disp title" aria-label="Johnson">JOHNSON</h1>
+      <div><span class="arc">THE DATA ARC</span></div>
+      <p class="credit">Story and code by <b>Johnson John Nyimbo</b> · Dar es Salaam</p>
+      <p class="lede">Computer Science graduate working toward data engineering. I turn messy data into answers people can act on, and I build the apps that collect it.</p>
+      <div class="actions">
+        <a class="btn solid fx" href="#origin">[ READ THE MANGA ]</a>
+        <button class="btn red fx" type="button" id="dossier-btn">[ 30-SECOND VERSION ]</button>
+      </div>
+      <div class="routes" role="group" aria-label="Choose your route">
+        <span class="label">HIRING FOR</span>
+        <button type="button" data-route="data">Data</button>
+        <button type="button" data-route="software">Software</button>
+        <button type="button" data-route="it">IT</button>
+      </div>
+      <a class="barcode" href="https://github.com/johnsonnyimbo" target="_blank" rel="noopener"><i aria-hidden="true"></i>github.com/johnsonnyimbo</a>
+    </div>
+
+    <div class="chart-wrap">
+      <div class="speed" aria-hidden="true"></div>
+      <div class="bubble" aria-hidden="true">Karibu!</div>
+      <span class="sfx" aria-hidden="true" lang="ja">ドン!</span>
+      <div class="pnl" id="hero-chart">
+        <div class="pnl-f"><div class="pnl-i">
+          <div class="chart-head"><h2 class="chart-title">Bigger fee, better player?</h2></div>
+          <p class="chart-sub">Every dot is a Man United or Brighton signing, 2022/23 to 2025/26. Hover one.</p>
+          <svg class="chart" data-chart="hero" viewBox="0 0 480 330" role="img" aria-label="Scatter chart of 38 signings, transfer fee against how they rated against same-position peers. Brighton's cheaper signings rate about as well as United's expensive ones."></svg>
+          <div class="legend"><span><i style="background:var(--c0)"></i>Brighton</span><span><i style="background:var(--c1)"></i>Man United</span></div>
+          <div class="tip" role="status"></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+  <span class="kv big" aria-hidden="true" lang="ja">ジョンソン</span>
+</section>
+
+<main id="main">
+
+<!-- ================= CHAPTER 1: ORIGIN ================= -->
+<section class="chapter" id="origin" aria-labelledby="origin-h">
+  <div class="wrap">
+    <div class="ch-head" data-reveal>
+      <div><p class="ch-num">CHAPTER 01</p><h2 class="disp ch-title" id="origin-h">Origin</h2></div>
+      <span class="kv" aria-hidden="true" lang="ja">起源</span>
+    </div>
+    <div class="origin">
+      <div class="narr" data-reveal>
+        <p class="cap">Dar es Salaam. A Computer Science student at the Institute of Finance Management (IFM) starts with data analytics, and decides he wants to build the pipelines behind the charts, not just the charts.</p>
+        <p class="cap">His rule: ask a real question, clean the data properly, check the numbers, then tell the story. In one project that meant catching a query bug that tripled global totals before anyone saw a chart.</p>
+        <p class="cap dark">He also builds software. Primary SIMS, a school system for Tanzanian primary schools, is the biggest thing he's built alone. And at Air Tanzania and Kisarawe Hospital he learned where data really comes from: a clerk, a cable and a login screen.</p>
+        <div class="saying"><q lang="sw">Haba na haba hujaza kibaba.</q><span>Little by little fills the measure. It's also how good data gets cleaned.</span></div>
+      </div>
+      <div class="pnl" data-reveal style="--d:.1s">
+        <div class="pnl-f"><div class="pnl-i status">
+          <h3>Status window</h3>
+          <dl>
+            <dt>Name</dt><dd>Johnson John Nyimbo</dd>
+            <dt>Class</dt><dd>Data engineer, in training</dd>
+            <dt>Degree</dt><dd>BSc Computer Science, IFM, 2026</dd>
+            <dt>Home base</dt><dd>Dar es Salaam, Tanzania</dd>
+            <dt>Languages</dt><dd>Kiswahili, English</dd>
+            <dt>Quests</dt><dd><b>8</b> completed, <b>1</b> in progress</dd>
+            <dt>Looking for</dt><dd>Data engineering and data analyst roles, internships and graduate programmes. Open to software and IT roles too.</dd>
+          </dl>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CHAPTER 2: DATA ARC ================= -->
+<section class="chapter" id="data" aria-labelledby="data-h">
+  <div class="wrap">
+    <div class="ch-head" data-reveal>
+      <div><p class="ch-num">CHAPTER 02</p><h2 class="disp ch-title" id="data-h">The Data Arc</h2></div>
+      <span class="kv" aria-hidden="true" lang="ja">データ編</span>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects by skill">
+      <span class="label">FILTER BY SKILL</span>
+      <button type="button" data-skill="all" aria-pressed="true">All</button>
+      <button type="button" data-skill="sql" aria-pressed="false">SQL</button>
+      <button type="button" data-skill="python" aria-pressed="false">Python</button>
+      <button type="button" data-skill="powerbi" aria-pressed="false">Power BI</button>
+      <button type="button" data-skill="excel" aria-pressed="false">Excel</button>
+      <button type="button" data-skill="laravel" aria-pressed="false">Laravel</button>
+      <button type="button" data-skill="php" aria-pressed="false">PHP</button>
+      <button type="button" data-skill="java" aria-pressed="false">Java</button>
+    </div>
+    <p class="filter-status" aria-live="polite"></p>
+
+    <article id="story" data-pid="transfers" data-skills="python sql postgresql powerbi">
+      <div class="story-grid">
+        <div class="steps">
+          <div class="step" data-step="1">
+            <span class="label">PANEL 1</span>
+            <h3 class="disp">Every dot is a paid signing</h3>
+            <p class="cap">Man United spend big. Brighton buy cheap, develop and sell. As a United fan, I wanted to settle the argument with data instead of headlines.</p>
+            <p class="cap">The dots are every paid signing from 2022/23 to 2025/26 who played enough to rate (450+ league minutes). Further right: bigger fee. Higher: he out-performed more players in his own position.</p>
+          </div>
+          <div class="step" data-step="2">
+            <span class="label">PANEL 2</span>
+            <h3 class="disp">Two ways of buying</h3>
+            <p class="cap">Colour them by club. Brighton's sit on the left. United's spread right, but they don't climb any higher.</p>
+            <p class="cap">Across all 38 rated signings, fee and output were essentially unrelated: a rank correlation of −0.08.</p>
+            <div class="guess" id="guess">
+              <p class="label">YOUR CALL</p>
+              <p class="q">Who got more output for every euro they spent?</p>
+              <div class="g-btns"><button class="btn" type="button" data-guess="b">Brighton</button><button class="btn" type="button" data-guess="u">Man United</button></div>
+              <p class="g-res" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="step" data-step="3">
+            <span class="label">PANEL 3</span>
+            <h3 class="disp">Same output, half the price</h3>
+            <p class="cap">Brighton paid €8.2m in fees for every 1,000 league minutes their signings played. United paid €15.6m.</p>
+            <p class="cap dark">13 of United's 19 rated signings performed below their fee rank. All seven of Brighton's best-value buys were midfielders costing €31.5m or less.</p>
+            <div><button class="btn solid fx" type="button" data-file="transfers">Open the full file</button></div>
+          </div>
+        </div>
+        <div class="stick">
+          <div class="pnl" id="story-chart">
+            <div class="pnl-f"><div class="pnl-i">
+              <div class="chart-head"><h3 class="chart-title">Does transfer money buy performance?</h3></div>
+              <p class="chart-sub">Python, PostgreSQL, Power BI</p>
+              <svg class="chart neutral" data-chart="story" viewBox="0 0 480 330" role="img" aria-label="The same 38 signings, revealed panel by panel as you scroll."></svg>
+              <div class="legend"><span><i style="background:var(--c0)"></i>Brighton</span><span><i style="background:var(--c1)"></i>Man United</span></div>
+              <div class="duel">
+                <div class="bar b0"><span>Brighton</span><span class="t"><span class="f"></span></span><b>€8.2m</b></div>
+                <div class="bar b1"><span>Man Utd</span><span class="t"><span class="f"></span></span><b>€15.6m</b></div>
+              </div>
+              <div class="tip" role="status"></div>
+            </div></div>
+          </div>
+          <span class="sfx" aria-hidden="true">Half the price!</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="grid">
+      <article class="pnl hov card g-wide" data-pid="covid" data-skills="sql postgresql excel" data-reveal>
+        <div class="pnl-f"><div class="pnl-i">
+          <span class="label" style="color:var(--red-t)">SIDE STORY</span>
+          <h3 style="margin-top:6px">COVID-19 Global Monitor</h3>
+          <p class="stack">PostgreSQL · SQL · Excel</p>
+          <p>Cases, deaths and vaccinations worldwide, January 2020 to April 2021, answered twice: in PostgreSQL with CTEs, window functions and views, and in an Excel workbook where every figure is a live formula.</p>
+          <div class="koma" aria-label="Four-panel strip: the bug I caught">
+            <div>I write the query for global daily cases.</div>
+            <div>…wait.</div>
+            <div><span>Totals are about 3× too high.</span></div>
+            <div>Missing continent filter. Fixed.</div>
+          </div>
+          <div class="facts">
+            <div><strong data-count="85171">85,171</strong>daily records</div>
+            <div><strong><span data-count="23">23</span>×</strong>vaccination gap, rich vs poor countries</div>
+          </div>
+          <p class="live" data-repo="Covid-Analysis-Project"></p>
+          <button class="btn fx open" type="button" data-file="covid">Open file</button>
+        </div></div>
+      </article>
+      <article class="pnl hov card g-tall" data-pid="nashville" data-skills="sql postgresql" data-reveal style="--d:.08s">
+        <div class="pnl-f"><div class="pnl-i">
+          <span class="label" style="color:var(--red-t)">SIDE STORY</span>
+          <h3 style="margin-top:6px">Nashville Housing</h3>
+          <p class="stack">PostgreSQL · SQL · Git</p>
+          <p>56,477 messy property sales turned into a clean table with four reproducible scripts. I caught 12 sales being silently dropped because their prices were stored as text, and wrote nine checks that verify every run.</p>
+          <p class="live" data-repo="nashville-housing-data-cleaning"></p>
+          <button class="btn fx open" type="button" data-file="nashville">Open file</button>
+        </div></div>
+      </article>
+      <article class="pnl hov card g-half" data-pid="bikes" data-skills="excel" data-reveal>
+        <div class="pnl-f"><div class="pnl-i">
+          <span class="label" style="color:var(--red-t)">SIDE STORY</span>
+          <h3 style="margin-top:6px">Bike Buyers Analysis</h3>
+          <p class="stack">Microsoft Excel</p>
+          <p>A 1,026-row customer dataset cleaned, 26 duplicates removed, then pivot tables with slicers and a three-chart dashboard on how age, income and commute distance relate to buying a bike.</p>
+          <button class="btn fx open" type="button" data-file="bikes">Open file</button>
+        </div></div>
+      </article>
+      <article class="pnl hov card g-half" data-pid="transfers" data-skills="python sql postgresql powerbi" data-reveal style="--d:.08s">
+        <div class="pnl-f"><div class="pnl-i">
+          <span class="label" style="color:var(--red-t)">BEHIND THE SCENES</span>
+          <h3 style="margin-top:6px">The transfer report</h3>
+          <p class="stack">Power BI · 7 pages</p>
+          <p class="live" data-repo="mufc-brighton-transfer-efficiency"></p>
+          <figure class="shot" style="margin-top:6px"><button class="zoom" type="button" aria-label="Enlarge the Power BI summary page"><img src="assets/img/mufc-summary.jpg" alt="Summary page of the Power BI report comparing Brighton and Manchester United" width="1137" height="651" loading="lazy"></button><figcaption>Summary page. Click to enlarge.</figcaption></figure>
+        </div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="splash" aria-label="Chapter 2 in one line">
+  <div class="speed" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="disp splash-big" data-slam><span>€8.2M</span> <em>vs</em> <span class="red">€15.6M</span></p>
+    <p class="splash-small">What Brighton and Man United paid in transfer fees for every 1,000 league minutes their signings played. Same output, about half the price.</p>
+  </div>
+  <span class="sfx" aria-hidden="true" lang="ja">ゴゴゴ</span>
+</section>
+
+<!-- ================= CHAPTER 3: SCHOOL ARC ================= -->
+<section class="chapter" id="school" aria-labelledby="school-h">
+  <div class="wrap">
+    <div class="ch-head" data-reveal>
+      <div><p class="ch-num">CHAPTER 03</p><h2 class="disp ch-title" id="school-h">The School Arc</h2></div>
+      <span class="kv" aria-hidden="true" lang="ja">学校編</span>
+    </div>
+
+    <article class="pnl sims" data-pid="sims" data-skills="laravel php javascript sql postgresql" data-reveal>
+      <div class="pnl-f"><div class="pnl-i">
+        <div>
+          <span class="label">BUILT SOLO · LARAVEL 13 · SUPABASE · POSTGRESQL</span>
+          <h3 class="disp">Primary SIMS</h3>
+          <p class="lead">A school information system for Tanzanian primary schools, Standard I to VII: pupils and families, attendance, results and report cards, fees, transport, notices and a parent portal.</p>
+          <ul class="points">
+            <li><b>Every rule is checked twice,</b> in Laravel and again in the database with row-level security, so a parent only ever sees their own children.</li>
+            <li><b>Results you can trust:</b> draft, ready, published. Published marks lock; every correction needs a reason and is logged.</li>
+            <li><b>Five roles</b>, from head teacher to parent, and one account can work across several schools.</li>
+            <li><b>348 automated tests</b>, plus separate database tests and my own security and QA audits.</li>
+          </ul>
+          <span class="tag red">PILOT-READY</span><span class="tag">NOT YET IN USE AT A REAL SCHOOL</span><span class="tag">PRIVATE REPO</span>
+          <div><button class="btn solid fx open" type="button" data-file="sims" style="margin-top:22px">Open file</button></div>
+        </div>
+        <div class="shots">
+          <figure class="shot a"><button class="zoom" type="button" aria-label="Enlarge the Primary SIMS dashboard"><img src="assets/img/sims-dashboard.jpg" alt="Primary SIMS overview dashboard with pupils enrolled, attendance and fees" width="1265" height="712" loading="lazy"></button></figure>
+          <figure class="shot b"><button class="zoom" type="button" aria-label="Enlarge a Primary SIMS academic report"><img src="assets/img/sims-report.jpg" alt="A pupil's academic report in Primary SIMS with scores, grades and remarks" width="919" height="563" loading="lazy"></button></figure>
+          <div class="bubble" aria-hidden="true">It greets you in Kiswahili too!</div>
+        </div>
+      </div></div>
+    </article>
+
+    <div class="grid">
+      <article class="pnl hov card g-third" data-pid="msaada" data-skills="laravel php sql postgresql" data-reveal>
+        <div class="pnl-f"><div class="pnl-i">
+          <span class="label" style="color:var(--red-t)">SIDE STORY</span>
+          <h3 style="margin-top:6px">Msaada Chap Chap</h3>
+          <p class="stack">Laravel · PostGIS · WebSockets · SMS/USSD</p>
+          <p>Emergency dispatch for Tanzania: finds the nearest ambulance with spatial queries, tracks drivers live, and reaches people without smartphones by SMS and USSD.</p>
+          <span class="tag ink">IN DEVELOPMENT</span>
+          <div><button class="btn fx open" type="button" data-file="msaada">Open file</button></div>
+        </div></div>
+      </article>
+      <article class="pnl hov card g-third" data-pid="attendance" data-skills="laravel php sql mysql" data-reveal style="--d:.06s">
+        <div class="pnl-f"><div class="pnl-i">
+          <span class="label" style="color:var(--red-t)">SIDE STORY</span>
+          <h3 style="margin-top:6px">QR + GPS Attendance</h3>
+          <p class="stack">Laravel · MySQL · Geofencing</p>
+          <p>Final-year project, team of five. My verification logic only counts a QR scan if it matches the timetable and the phone is inside the classroom's GPS radius.</p>
+          <span class="tag">TEAM LEAD DEVELOPER</span>
+          <div><button class="btn fx open" type="button" data-file="attendance">Open file</button></div>
+        </div></div>
+      </article>
+      <article class="pnl hov card g-third" data-pid="retail" data-skills="java firebase" data-reveal style="--d:.12s">
+        <div class="pnl-f"><div class="pnl-i">
+          <span class="label" style="color:var(--red-t)">SIDE STORY</span>
+          <h3 style="margin-top:6px">Retail Inventory Hub</h3>
+          <p class="stack">Java · Android · Firebase</p>
+          <p>A stock and sales app for shops, with roles, low-stock alerts, sales reports, and one-tap calls or texts to suppliers.</p>
+          <p class="live" data-repo="Retail-Inventory-Hub"></p>
+          <div><button class="btn fx open" type="button" data-file="retail">Open file</button></div>
+        </div></div>
+      </article>
+      <article class="pnl hov card g-half" data-pid="cart" data-skills="php javascript sql mysql" data-reveal>
+        <div class="pnl-f"><div class="pnl-i">
+          <span class="label" style="color:var(--red-t)">SIDE STORY</span>
+          <h3 style="margin-top:6px">Campus Cart</h3>
+          <p class="stack">PHP · MySQL · JavaScript</p>
+          <p>A marketplace for IFM students, built alone end to end: listings, cart, checkout, orders, messaging and an admin area. Passwords hashed, queries prepared, forms CSRF-protected.</p>
+          <button class="btn fx open" type="button" data-file="cart">Open file</button>
+        </div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="splash" aria-label="Chapter 3 in one line">
+  <div class="speed" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="disp splash-big" data-slam><span>348 tests.</span> <span class="red">Built solo.</span></p>
+    <p class="splash-small">Primary SIMS, a school system for Tanzanian primary schools, with every access rule checked twice.</p>
+  </div>
+  <span class="sfx" aria-hidden="true" lang="ja">ドドド</span>
+</section>
+
+<!-- ================= POWER-UPS ================= -->
+<section class="chapter" id="powers" aria-labelledby="powers-h">
+  <div class="wrap">
+    <div class="ch-head" data-reveal>
+      <div><p class="ch-num">SPECIAL CHAPTER</p><h2 class="disp ch-title" id="powers-h">Power-ups</h2></div>
+      <span class="kv" aria-hidden="true" lang="ja">卍解</span>
+    </div>
+    <div class="pw-top">
+      <div data-reveal>
+        <p class="cap" style="font-size:17px">Each language starts sealed. Unleash it to see what it has unlocked in real projects: tap for an instant release, or press and hold to charge it. No self-ratings: every rank is a count of projects.</p>
+        <button class="btn red fx release" type="button" id="release-all" aria-pressed="false">[ RELEASE ALL // <span lang="ja" style="font-family:var(--jp);font-weight:900">全解放</span> ]</button>
+      </div>
+      <div data-reveal style="--d:.1s">
+        <svg class="radar" id="radar" viewBox="0 0 420 380" role="group" aria-label="Battle stats: projects shipped per area. Select an area to see its projects."></svg>
+        <p class="radar-note">Projects shipped per area. Tap an area to see them.</p>
+        <p class="radar-list" id="radar-list" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="pw-grid" id="pw-grid"></div>
+  </div>
+</section>
+
+<!-- ================= TRAINING ARC ================= -->
+<section class="chapter" id="training" aria-labelledby="training-h">
+  <div class="wrap">
+    <div class="ch-head" data-reveal>
+      <div><p class="ch-num">CHAPTER 04</p><h2 class="disp ch-title" id="training-h">The Training Arc</h2></div>
+      <span class="kv" aria-hidden="true" lang="ja">修行編</span>
+    </div>
+    <div class="train">
+      <article class="pnl" data-reveal>
+        <div class="pnl-f"><div class="pnl-i">
+          <h3>Air Tanzania</h3>
+          <p class="role">ICT Department Trainee</p>
+          <p class="place">Air Tanzania Company Limited, Dar es Salaam</p>
+          <ul>
+            <li>Managed Active Directory user accounts, domain permissions and role-based provisioning.</li>
+            <li>Supported Sophos Firewall configuration, monitoring and access policies.</li>
+            <li>Diagnosed connectivity problems with <code>ping</code>, <code>tracert</code> and port tracing.</li>
+            <li>Deployed MicroSIP softphones for internal and call-centre lines; configured VoIP and landlines.</li>
+            <li>Supported the PEPMIS and ERMS platforms, kept the hardware inventory, and handled cabling, printers and Remote Desktop.</li>
+          </ul>
+        </div></div>
+      </article>
+      <article class="pnl" data-reveal style="--d:.08s">
+        <div class="pnl-f"><div class="pnl-i">
+          <h3>Kisarawe Hospital</h3>
+          <p class="role">System and Network Administration Support</p>
+          <p class="place">Field training, Coast Region</p>
+          <ul>
+            <li>Supported GoTHoMIS, the Government Hospital Management Information System.</li>
+            <li>Diagnosed hardware faults, troubleshot the network and maintained the infrastructure.</li>
+            <li>Ran network cabling and trained staff on the systems they use every day.</li>
+          </ul>
+        </div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ACADEMY ================= -->
+<section class="chapter" id="academy" aria-labelledby="academy-h">
+  <div class="wrap">
+    <div class="ch-head" data-reveal>
+      <div><p class="ch-num">CHAPTER 05</p><h2 class="disp ch-title" id="academy-h">The Academy</h2></div>
+      <span class="kv" aria-hidden="true" lang="ja">学園</span>
+    </div>
+    <div class="academy">
+      <div class="pnl" data-reveal><div class="pnl-f"><div class="pnl-i"><span class="yr">2026</span><h3>BSc in Computer Science</h3><p>Institute of Finance Management (IFM), Dar es Salaam</p></div></div></div>
+      <div class="pnl" data-reveal style="--d:.06s"><div class="pnl-f"><div class="pnl-i"><span class="yr">2021 TO 2023</span><h3>Advanced Certificate of Secondary Education</h3><p>Loyola High School, Dar es Salaam</p></div></div></div>
+      <div class="pnl" data-reveal style="--d:.12s"><div class="pnl-f"><div class="pnl-i"><span class="yr">2017 TO 2020</span><h3>Certificate of Secondary Education</h3><p>Loyola High School, Dar es Salaam</p></div></div></div>
+    </div>
+    <div class="honors" data-reveal>
+      <span class="cap">4th place, Future STEM Business Leaders Programme (2021)</span>
+      <span class="cap">Certificate of Recognition for poster design and photo editing, Loyola High School Magazine (2022)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL PAGE ================= -->
+<section class="final" id="contact" aria-labelledby="contact-h">
+  <div class="speed" aria-hidden="true"></div>
+  <span class="kv" aria-hidden="true" lang="ja">つづく</span>
+  <div class="wrap" data-reveal>
+    <p class="ch-num">FINAL PAGE</p>
+    <h2 class="disp" id="contact-h">Itaendelea…</h2>
+    <p class="mono" style="font-size:14px;color:var(--muted)">Swahili for “to be continued”.</p>
+    <div class="bubble">Your move. Ping me on WhatsApp!</div>
+    <p class="lead">I'm looking for data engineering and data analyst roles, internships and graduate programmes, on-site in Dar es Salaam or remote. Software and IT roles too.</p>
+    <div class="actions">
+      <button class="btn red fx" type="button" data-open-wa>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8.5 19z"/></svg>Chat on WhatsApp</button>
+      <a class="btn solid" href="mailto:johnsonnyimbo20@gmail.com">Email me</a>
+      <button class="btn" type="button" id="copy-email">Copy email</button>
+      <a class="btn" href="assets/cv/Johnson_John_Nyimbo_CV.pdf" download>Download CV</a>
+      <a class="btn" href="https://github.com/johnsonnyimbo" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.instagram.com/i.am.nyimbo/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <p class="mono" style="font-size:13px;color:var(--muted);margin-top:16px">johnsonnyimbo20@gmail.com</p>
+    <div class="bonus pnl" id="bonus" hidden>
+      <div class="pnl-f"><div class="pnl-i">
+        <p class="label" style="color:var(--red-t)">BONUS PANEL · COLLECTION COMPLETE</p>
+        <h3 class="disp">Next arc: Data Engineering</h3>
+        <p>You found everything. Here's what I'm training next: ETL and ELT pipelines, workflow orchestration, data modelling and warehousing, and cloud data platforms. Vol. 02 is in progress.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><q lang="sw">Kila lenye mwanzo lina mwisho.</q> Whatever begins must come to an end.</span>
+    <nav aria-label="Social"><a href="https://github.com/johnsonnyimbo" target="_blank" rel="noopener">GitHub</a><a href="https://www.instagram.com/i.am.nyimbo/" target="_blank" rel="noopener">Instagram</a><span>© 2026 Johnson John Nyimbo</span></nav>
+  </div>
+</footer>
+
+<aside class="zukan" id="zukan" aria-label="Collection" hidden>
+  <div class="zk-head"><h2 class="disp">Collection <span lang="ja">図鑑</span></h2><button class="btn solid" type="button" id="zukan-close">Close</button></div>
+  <p class="zk-sub">Things you've discovered. Saved only in this browser.</p>
+  <ul id="zukan-list"></ul>
+</aside>
+
+<!-- project file (opens with a katana slash) -->
+<div class="file" id="file" role="dialog" aria-modal="true" aria-labelledby="file-title">
+  <div class="sheet" id="sheet"></div>
+</div>
+
+<!-- WhatsApp -->
+<div class="wa-card" id="wa-card" role="dialog" aria-modal="false" aria-labelledby="wa-title">
+  <h2 id="wa-title">Johnson</h2>
+  <p class="sub">Replies on WhatsApp</p>
+  <p class="bubble">Habari! What would you like to talk about?</p>
+  <button class="wa-opt" type="button" aria-pressed="false" data-msg="Hi Johnson, I saw your portfolio and I have a role you might fit.">I have a job or internship</button>
+  <button class="wa-opt" type="button" aria-pressed="false" data-msg="Hi Johnson, I saw your portfolio and I'd like to talk about a project.">I'd like to discuss a project</button>
+  <button class="wa-opt" type="button" aria-pressed="false" data-msg="Hi Johnson, I came across your portfolio and wanted to say hi.">Just saying hi</button>
+  <a class="btn solid wa-send" id="wa-send" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+  <p class="wa-err" id="wa-err" role="alert"></p>
+</div>
+<button class="wa-fab" id="wa-fab" type="button" aria-expanded="false" aria-controls="wa-card" aria-label="Chat on WhatsApp">
+  <span class="ico" aria-hidden="true">
+    <svg class="chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.4-4A8 8 0 1 1 8.5 19z"/></svg>
+    <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </span>
+  <span class="lbl">WhatsApp</span>
+</button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot"><button class="btn solid" type="button">Close</button><img alt="" width="1600" height="1000"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/gsap.min.js" defer></script>
+<script src="assets/js/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/signings.js" defer></script>
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
